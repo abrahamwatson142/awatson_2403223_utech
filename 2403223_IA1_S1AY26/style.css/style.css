@@ -1,0 +1,396 @@
+:root {
+    --primary-color:#CC5500;
+    --black-bg: #000000;
+    --font-family: 'Arial', sans-serif;
+    --font-size: 16px;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+header h1 {
+    font-style: italic;
+}
+
+header img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    margin: 0;
+    background-color: var(--black-bg);
+    color: var(--primary-color);
+}
+
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+#home {
+    padding: 20px;
+}
+
+#home p{
+    font-style: italic;
+}
+
+#home img {
+    max-width: 200px;
+    
+}
+
+nav a{
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #FFA050;
+    text-decoration: underline;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 2px solid var(--primary-color);
+}
+
+footer p {
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    #home img {
+        max-width: 150px;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (min-width: 950px) {
+    .container {
+        max-width: 900px;
+    }
+    
+}
+
+#personality, #personal-development, #storyboard {
+    padding: 20px;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+#personality ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 15px;
+    border: 1px solid var(--primary-color);
+    text-align: center;
+}
+
+.resume {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.resume_des {
+    --text-color: #727171;
+    color: var(--text-color);
+    font-size: .8rem;
+}
+
+.resume_body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10px;
+    background-color: var(--black-bg);
+    color: white;
+}
+
+.resume_con img {
+    max-width: 200px;
+    height: auto;
+}
+
+.container_res {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    padding: 5rem;
+    background: #070707;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+@media only screen and (max-width: 768px) {
+    .container_res {
+        width: 100%;
+        grid-template-columns: 1fr;
+        padding: 3rem;
+        gap: 7rem;
+    }
+}
+
+.resume_pro {
+    grid-column: 1 / -1;
+    margin-bottom: 2rem;
+}
+
+.resume_con {
+    display: flex;
+    gap: 2rem;
+}
+
+.resume_img img {
+    max-width: 250px;
+}
+
+.resume_first_name {
+    color: white;
+    font-weight: 200;
+    font-size: clamp(2rem, 8vw, 4rem);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: -0.8rem;
+}
+
+.resume_last_name {
+    color: var(--primary-color);
+    font-weight: 200;
+    font-size: clamp(2.5rem, 15vw, 7rem);
+    text-transform: uppercase;
+    display: block;
+}
+
+.resume_title {
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+@media only screen and (max-width: 768px) {
+    .resume_pro {
+        flex-direction: column;
+    }
+}
+
+.p_color {
+    --text-color: #727171;
+    color: var(--text-color);
+}
+
+.pdev_heading {
+    --text-color: white;
+    color: var(--text-color);
+}
+
+.skill_list {
+    margin-top: 1rem;
+    margin-right: 5rem;
+    line-height: 1rem;
+    --text-color: #727171;
+    color: var(--text-color);
+}
+
+.title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.item_pro {
+    --text-color: #727171;
+    color: var(--text-color);
+    font-weight: 300;
+    margin-left: 1rem;
+}
+
+.item_title {
+    color: white;
+    font-weight: 500;
+    margin-left: 1rem;
+    font-size: .8rem;
+}
+
+.item_sub {
+    --text-color: #727171;
+    color: var(--text-color);
+    font-weight: 400;
+    margin-left: 1rem;
+}
+
+.description {
+    margin-top: 1rem;
+    margin-left: 1rem;
+    --text-color: #727171;
+    color: var(--text-color);
+    font-size: .9rem;
+}
+
+.ref_name {
+    margin-left: 1rem;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.group-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.edu_item {
+    margin-top: 2rem;
+}
+
+.h_color {
+    border-color:#CC5500;
+}
+
+img[alt="Achieve Goals"] {
+    max-width: 300px; 
+    height: auto; 
+}
+
+img[alt="time"] {
+    max-width: 300px; 
+    height: auto; 
+}
+
+img[alt="surround"] {
+    max-width: 300px; 
+    height: auto; 
+}
+
+img[alt="life"] {
+    max-width: 300px; 
+    height: auto; 
+}
+
+.person_p {
+    color: lightgrey;
+}
+
+.per_container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+.ai div {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.ai div:last-child {
+    border-bottom: none;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img[alt="lesson"] {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+#storyboard img[alt="wireframes"] {
+    max-width: 300px; 
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease; 
+}
+
+#storyboard img[alt="wireframes"]:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+@media (min-width: 768px) {
+    #storyboard {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+        gap: 20px;
+        align-items: start;
+    }
+
+    #storyboard img[alt="wireframes"] {
+        max-width: 100%; /* Full width within grid cell */
+        margin: 0; /* Remove extra margin in grid */
+    }
+
+    #storyboard h3,
+    #storyboard p {
+        grid-column: 1 / -1; /* Text spans all columns */
+        text-align: center;
+    }
+}
+
+#storyboard h2 {
+    color: var(--text-color, white);
+}
+
+#storyboard h3 {
+    color: var(--primary-color);
+}
+
+#storyboard p {
+    color: lightgrey;
+}
+
+
+ 
+
+
+
+
+
